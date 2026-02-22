@@ -1,0 +1,15 @@
+<p>notification center!</p>
+
+<div>
+  <button class="notif-btn success" (click)="showMessage('btn1')">Success</button>
+  <button class="notif-btn error" (click)="showMessage('btn2')">Error</button>
+  <button class="notif-btn warning" (click)="showMessage('btn3')">Warning</button>
+  <button class="notif-btn info" (click)="showMessage('btn4')">Info</button>
+
+  <div class="notification-box" [ngSwitch]="selectedButton">
+    <p *ngSwitchCase="'btn1'" class="Success">Success: Profile updated</p>
+    <p *ngSwitchCase="'btn2'" class="Error">Error: Failed to load data</p>
+    <p *ngSwitchCase="'btn3'" class="Warning">Warning: Password is weak</p>
+    <p *ngSwitchCase="'btn4'" class="Info">Info: Update is available</p>
+  </div>
+</div>

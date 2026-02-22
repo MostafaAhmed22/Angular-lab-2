@@ -1,0 +1,11 @@
+<h3>Products</h3>
+
+    <app-card
+      *ngFor="let product of products;let i = index"
+      [product]="product"
+      [index] = i
+      (deleteProduct)="deleteProduc($event)"
+      (favoriteProduct)="favoriteProduc($event)"
+      (updateProduct)="updateProduc($event)">
+    </app-card>
+  

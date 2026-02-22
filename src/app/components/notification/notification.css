@@ -1,0 +1,53 @@
+.notification-box p {
+	margin: 8px 0;
+	padding: 10px 14px;
+	border-radius: 6px;
+	color: #fff;
+	display: inline-block;
+	min-width: 220px;
+	font-weight: 600;
+}
+
+.Success {
+	background: #4caf50;
+	border: 1px solid #3a9a44;
+}
+
+.Error {
+	background: #f44336;
+	border: 1px solid #d32f2f;
+}
+
+.Warning {
+	background: #ff9800;
+	border: 1px solid #e68a00;
+	color: #2b2b00;
+}
+
+.Info {
+	background: #2196f3;
+	border: 1px solid #1976d2;
+}
+
+
+.notification-box {
+	padding: 8px;
+}
+
+.notif-btn {
+	margin: 6px 6px 6px 0;
+	padding: 8px 12px;
+	border: 0;
+	border-radius: 6px;
+	color: #fff;
+	cursor: pointer;
+	font-weight: 600;
+	box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.notif-btn.success { background: #4caf50; }
+.notif-btn.error { background: #f44336; }
+.notif-btn.warning { background: #ff9800; color: #2b2b00; }
+.notif-btn.info { background: #2196f3; }
+
+
+

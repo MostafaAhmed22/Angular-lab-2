@@ -1,0 +1,30 @@
+<h3>Add Product</h3>
+<form [formGroup]="form" (ngSubmit)="addProduct()">
+  <input
+    type="text"
+    [(ngModel)]="name"
+    placeholder="Product Name"
+    name="name"
+    formControlName="name"
+  />
+  @if (form.get('name')?.errors?.['required'] && form.get('name')?.dirty) {
+    <p>name is required</p>
+  }
+@if(form.get('name')?.errors?.['minlength']) {
+    <p> Name must be at least 2 characters</p>
+  }
+  @if(form.get('name')?.errors?.['maxlength']) {
+    <p> Name must be at most 10 characters</p>
+  }
+  <input
+    type="number"
+    [(ngModel)]="price"
+    placeholder="Price"
+    name="price"
+    formControlName="price"
+  />
+   @if (form.get('price')?.errors?.['required'] && form.get('price')?.dirty) {
+    <p>Price is required</p>
+  }
+  <button type="submit">Add</button>
+</form>
